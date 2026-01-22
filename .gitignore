@@ -1,0 +1,23 @@
+# Build
+build/
+cmake-build-*/
+
+# Objects / binaries
+*.o
+*.obj
+*.exe
+*.app
+
+# Qt
+*.pro.user
+*.qmlc
+.qmake.stash
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
